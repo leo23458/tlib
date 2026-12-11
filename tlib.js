@@ -1,5 +1,5 @@
 /*
- * tlib.js
+ * tlib.js edited
  *
  * Universal JavaScript library for Tampermonkey scripts.
  *
